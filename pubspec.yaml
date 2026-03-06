@@ -1,0 +1,47 @@
+name: payfair
+description: "Payfair — Fair Money. No Wahala."
+publish_to: "none"
+version: 1.5.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Navigation
+  go_router: ^14.2.0
+
+  # Animations
+  flutter_animate: ^4.5.0
+
+  # Fonts
+  google_fonts: ^6.2.1
+
+  # Storage
+  shared_preferences: ^2.3.2
+
+  # Localisation / formatting
+  intl: ^0.19.0
+
+  # Biometrics
+  local_auth: ^2.3.0
+
+  # Toast
+  fluttertoast: ^8.2.8
+
+  # Icons
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
